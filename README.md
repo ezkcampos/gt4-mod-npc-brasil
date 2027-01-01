@@ -6,7 +6,7 @@
 
 ![Versão](https://img.shields.io/badge/vers%C3%A3o-0.1.0-2ea44f) ![Jogo](https://img.shields.io/badge/jogo-GT4%20Revisited-1f6feb) [![Licença](https://img.shields.io/badge/licen%C3%A7a-CC%20BY--NC%204.0-f0b400)](LICENSE) [![YouTube](https://img.shields.io/badge/YouTube-Paddock%20Secreto-ff0000?logo=youtube&logoColor=white)](https://www.youtube.com/@paddock_secreto)
 
-### [⬇ Baixar o uno_cdr.zip](https://github.com/ezkcampos/gt4-mod-npc-brasil/releases/latest/download/uno_cdr.zip)
+### [⬇ Baixar o uno_cdr.zip](https://github.com/ezkcampos/gt4-mod-npc-brasil/raw/main/download/uno_cdr.zip)
 
 <img src="imagens/capa.jpg" width="100%">
 
@@ -46,7 +46,7 @@ O GT4 Prologue não aceita carros de mod.
 
 ## Como instalar
 
-1. Baixe o [`uno_cdr.zip`](https://github.com/ezkcampos/gt4-mod-npc-brasil/releases/latest/download/uno_cdr.zip). Não precisa extrair.
+1. Baixe o [`uno_cdr.zip`](https://github.com/ezkcampos/gt4-mod-npc-brasil/raw/main/download/uno_cdr.zip). Não precisa extrair.
 2. No jogo, abra **Settings → Mods → Install mod** e escolha o ZIP. Também dá para arrastar o arquivo para a tela do menu.
 3. Ligue o mod **NPC Brasil: Uno CDR**.
 4. Procure o **Uno CS Top 1.5 CDR** na **Fiat**: na concessionária do Gran Turismo mode ou no Arcade.
@@ -96,6 +96,7 @@ uno_cdr/                o mod, como ele vai para o ZIP
 ├── wheels/             a roda do Tempra
 ├── models/             .glb de menu, corrida, noite e rodas
 └── images/             foto, miniatura e logotipo dos menus
+download/               o uno_cdr.zip pronto para instalar
 ferramentas/            o conversor de KN5 para .glb e o empacotador
 ```
 
