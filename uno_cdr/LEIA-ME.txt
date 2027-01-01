@@ -1,0 +1,15 @@
+Fiat Uno CS Top 1.5 "CDR" 1989 para o GT4 Revisited
+NPC Brasil 0.1.0 - Ezequiel Paddock Secreto
+
+COMO INSTALAR
+1. No jogo, abra Settings > Mods > Install mod e escolha o uno_cdr.zip (nao precisa extrair).
+2. Ligue o mod "NPC Brasil: Uno CDR".
+3. O carro esta na Fiat, na Italia: na concessionaria do Gran Turismo mode e no Arcade.
+
+Nao funciona no PS2 nem no PCSX2: e um mod do GT4 Revisited.
+
+Canal: https://www.youtube.com/@paddock_secreto
+Projeto: https://github.com/ezkcampos/gt4-mod-npc-brasil
+
+Licenca CC BY-NC 4.0: pode usar, modificar e compartilhar com credito; nao pode vender.
+Homenagem de fa ao canal Carro de Review, sem vinculo oficial. Marcas pertencem aos seus donos.
